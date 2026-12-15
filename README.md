@@ -39,24 +39,24 @@ I am an **AI/ML Engineer and Researcher** specializing in **Agentic AI Systems**
 
 ### 🌟 Featured Work
 
-<sub>Dr. Ana, CartographAI and AyuvuOS were built at work, so their code is private. Ask me about them on LinkedIn.</sub>
+<sub>The first three were built at work, so their code is private. Ask me about them on LinkedIn.</sub>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>🩺 Dr. Ana — AI Clinical Assistant</h4>
+      <h4>🩺 AI Clinical Voice Assistant</h4>
       <p>Clinical voice assistant converting doctor-patient consultation audio into structured medical records with RAG differential diagnosis.</p>
       <p><b>Tech:</b> Whisper, LiteLLM, LangChain, Qdrant, FastAPI, PostgreSQL, AWS</p>
     </td>
     <td width="50%" valign="top">
-      <h4>🗺️ CartographAI — Schema Mapping Engine</h4>
+      <h4>🗺️ AI Schema Mapping Engine</h4>
       <p>AI-driven DB schema-mapping engine automating source-to-target database migrations using RAG & FAISS vector search.</p>
       <p><b>Tech:</b> FastAPI, Sentence-Transformers, FAISS, PostgreSQL, OAuth2, Docker</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🏥 AyuvuOS — Clinical Care Platform</h4>
+      <h4>🏥 Real-Time Clinical Care Platform</h4>
       <p>Real-time clinical decision-support & care orchestration platform matching patient vitals to SOPs via multi-agent execution.</p>
       <p><b>Tech:</b> Apache Kafka, Siddhi CEP, Celery, MCP, Nebula Graph DB, React</p>
     </td>
