@@ -39,7 +39,7 @@ I am an **AI/ML Engineer and Researcher** specializing in **Agentic AI Systems**
 
 ### 🌟 Featured Work
 
-<sub>Built at work, so the code is private. Ask me about them on LinkedIn.</sub>
+<sub>Dr. Ana, CartographAI and AyuvuOS were built at work, so their code is private. Ask me about them on LinkedIn.</sub>
 
 <table width="100%">
   <tr>
@@ -62,6 +62,7 @@ I am an **AI/ML Engineer and Researcher** specializing in **Agentic AI Systems**
     </td>
     <td width="50%" valign="top">
       <h4>⚡ End-to-End Airflow ETL Pipeline</h4>
+      <p><i>Personal project · repo coming soon</i></p>
       <p>Production data engineering pipeline with quality audits, Pandas transformations, PostgreSQL loading, and automated HTML reporting.</p>
       <p><b>Tech:</b> Apache Airflow, PostgreSQL, Pandas, Docker, Python, Pytest</p>
     </td>
