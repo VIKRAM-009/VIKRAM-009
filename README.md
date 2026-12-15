@@ -5,7 +5,6 @@
 
   <p align="center">
     <a href="https://linkedin.com/in/vikram-rautela-467b55330"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:vicky2000rautela@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://github.com/VIKRAM-009"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   </p>
 
@@ -19,7 +18,7 @@ I am an **AI/ML Engineer and Researcher** specializing in **Agentic AI Systems**
 
 - 🔭 Currently working as **AI Engineer at Techsophy**, designing enterprise-grade AI healthcare applications and multi-agent platforms.
 - 🔬 Author of published research in **AI-driven diagnostics (IEEE 2026)** and **solar power anomaly detection (IJISRT 2025)**.
-- 🏆 Ranked **Global AIR 23** in **IEEE Xtreme**.
+- 🏆 Ranked **23** in **IEEE Xtreme**.
 - 🛠 Expertise in constructing autonomous workflows, vector database search engines, Model Context Protocol (MCP) agents, and event-driven microservices (FastAPI, Kafka, Docker, Kubernetes).
 
 ---
@@ -38,7 +37,9 @@ I am an **AI/ML Engineer and Researcher** specializing in **Agentic AI Systems**
 
 ---
 
-### 🌟 Featured Projects
+### 🌟 Featured Work
+
+<sub>Built at work, so the code is private. Ask me about them on LinkedIn.</sub>
 
 <table width="100%">
   <tr>
@@ -88,23 +89,18 @@ I am an **AI/ML Engineer and Researcher** specializing in **Agentic AI Systems**
 1. 📄 **AI-Driven Palm Sweat Analysis for Stress Detection and Health Monitoring**  
    *IEEE Conference Proceedings (March 2026)*
 2. 📄 **Enhancing Solar Power Reliability: AI-Driven Anomaly Detection for Fault Diagnosis**  
-   *International Journal of Innovative Science and Research Technology (March 2025)*
+   *International Journal of Innovative Science and Research Technology (March 2025)* · [DOI: 10.38124/ijisrt/25mar1275](https://doi.org/10.38124/ijisrt/25mar1275) · [Code](https://github.com/VIKRAM-009/Anomaly-detection-Solar-Power-Plant)
 
 ---
 
 ### 🏆 Certifications & Achievements
 
-- 🥇 **IEEE Xtreme** — *Global Air Rank 23*
+- 🥇 **IEEE Xtreme** — *Rank 23*
 - 📜 **AI & ML Specialization** — *360DigiTMG & AISPARY*
 - 📜 **SQL for Data Science Certification** — *360DigiTMG & AISPARY*
 - 📊 **Power BI and Tableau Data Analyst Certification** — *360DigiTMG & AISPARY*
 
 ---
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VIKRAM-009&show_icons=true&theme=dark&count_private=true" alt="Vikram's GitHub Stats" height="175"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIKRAM-009&layout=compact&theme=dark" alt="Top Languages" height="175"/>
-</div>
 
 <div align="center">
   <sub>Designed & Maintained by <a href="https://github.com/VIKRAM-009">Vikram Rautela</a></sub>
